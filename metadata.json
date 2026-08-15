@@ -1,0 +1,6 @@
+{
+  "name": "ServiceNeed",
+  "description": "Bangladesh-first Service Super App (MVP) connecting customers, verified technical providers, and local agent shops with real-time matchmaking, live simulated tracking, and local MFS payments.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
